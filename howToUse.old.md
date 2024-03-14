@@ -38,7 +38,7 @@
 3. 모드 적용
 4. 원본 복구
 5. 모드 파일 생성
-   ![alt text](./imgs/cli_main.webp.webp)
+   ![alt text](./imgs/cli_main.webp)
 
 ### 모드 생성 메뉴
 
