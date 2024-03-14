@@ -30,12 +30,12 @@
 
 다음 3가지 방법 중 골라서 사용하시면 됩니다.
 
-1. 최신버전 exe 파일 [다운로드](https://oo.pe/https://github.com/Insiro/GenshinVoiceManager/releases/latest)
+1. 최신버전 exe 파일 [다운로드](https://oo.pe/https://github.com/Insiro/G_VoiceManager/releases/latest)
 2. 코드 직접 실행
 
 ```cmd
-git clone https://github.com/Insiro/GenshinVoiceManager.git
-cd GenshinVoiceManager
+git clone https://github.com/Insiro/G_VoiceManager.git
+cd G_VoiceManager
 pip3 install -r requirement.txt # pipenv install  & pipenv shell로 대치 가능
 python main.py
 ```
@@ -43,8 +43,8 @@ python main.py
 3. 직접 exe 빌드
 
 ```cmd
-git clone https://github.com/Insiro/GenshinVoiceManager.git
-cd GenshinVoiceManager
+git clone https://github.com/Insiro/G_VoiceManager.git
+cd G_VoiceManager
 pip3 install -r requirement.txt # pipenv install  & pipenv shell로 대치 가능
 build.cmd
 ```
