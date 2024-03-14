@@ -99,14 +99,14 @@
 
 ## Ask - 기타 질문
 
--   **Ask1 : 도구를 사용하였더니 파일이 삭제되었습니다.\_**
+-   **Ask1 : 도구를 사용하였더니 파일이 삭제되었습니다.\_**  
     책임 안진다고 하였습니다. 프로그램 실행할때, 면책 조항에 기입 되어 있습니다.  
     사용하면서 생기는 모든 문제는 사용자 책임임
--   **_Ask2 : 바이러스가 있다고 나옵니다.(수정 완료)_**
+-   **_Ask2 : 바이러스가 있다고 나옵니다.(수정 완료)_**  
     바이러스가 있다고 나오는건, python코드를 exe로 만드는 `pyinstaller`를 사용해서입니다.
     그 이유는 [pyinstaller issue](https://oo.pe/https://github.com/pyinstaller/pyinstaller/issues/603#issuecomment-59615569) 에 적혀있습니다.
--   **_Ask4 : GUI라 버그가 많은거같습니다. 구버전을 사용하고 싶습니다_**
-    [구버전](https://oo.pe/https://github.com/Insiro/GenshinVoiceManager/releases/tag/1.0.0)
-    [사용법](/howToUse.old)
--   **_Ask5 : 최신 버전을 사용하고 싶습니다._**
-    [튜토리얼](/home)의 직접 빌드 또는 직접 실행을 하시면 됩니다
+-   **_Ask4 : GUI라 버그가 많은거같습니다. 구버전을 사용하고 싶습니다_**  
+    [구버전](https://oo.pe/https://github.com/Insiro/GenshinVoiceManager/releases/tag/1.0.0)  
+    [사용법](/howToUse.old)  
+-   **_Ask5 : 최신 버전을 사용하고 싶습니다._**  
+    [튜토리얼](./home)의 직접 빌드 또는 직접 실행을 하시면 됩니다
