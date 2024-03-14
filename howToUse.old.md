@@ -47,3 +47,33 @@
 3. 모드 소스폴더 비우기
 4. 모드 생성  
    ![alt text](./imgs/cli_mod.webp)
+
+
+
+
+
+### Desc configuration
+
+| name             | desc                                                                                       |
+| ---------------- | ------------------------------------------------------------------------------------------ |
+| temp path        | Path for Temprary file save                                                                |
+| resource path    | Path for Save Resource files like `Generated Sound File`                                   |
+| genshin path     | Genshin GameData Path                                                                      |
+| mods source path | Mod Source folders saved path                                                              |
+| backup path      | Path for Original Sound File will saved, **Recommand to Set same drive with Genshin Path** |
+| voice_lang       | Voice Language for apply mod                                                               |
+| locale           | display locale, Currently support code are [`en`, `kr`]                                    |
+
+<details><summary>Json Example</summary>
+    
+```json
+{
+    "temp_path": ".\\temp",
+    "resource_path": ".\\resources",
+    "genshin_path": "C:\\Program Files\\Genshin Impact\\Genshin Impact game",
+    "mod_sources_path": ".\\resources\\mods",
+    "voice_lang": "Japanese",
+    "backup_path": ".\\resources\\backup",
+    "locale": "en"
+}
+```
