@@ -9,13 +9,13 @@
 
 -   **Cont2: 버그가 많아요! 알려줄게요. 그리고 이 기능이 있으면 좋겠어요!**  
 
-    -   버그가 많다면 [여기](https://github.com/Insiro/GenshinVoiceManager/issues)에 이슈를 만들어서 알려주세요.
+    -   버그가 많다면 [여기](https://github.com/Insiro/G_VoiceManager/issues)에 이슈를 만들어서 알려주세요.
     -   특히 버그 창이 같이 뜨는 경우, 해당 내용을 함께 알려주시면 고치기 쉬워집니다.  
         추가로, config.json에서 log 항목을 true로 변경하면 버그 이외에도 사용 현황이 함께 기록됩니다.
 
 -   **Cont3: 제가 기여할 수 있을까요?**  
 
-    -   코드를 [깃허브](https://github.com/Insiro/GenshinVoiceManager)에 올려놓았으니, 코드를 수정해서 PR을 보내주세요.
+    -   코드를 [깃허브](https://github.com/Insiro/G_VoiceManager)에 올려놓았으니, 코드를 수정해서 PR을 보내주세요.
 
 -   **Cont4: 도와주고 싶은데 로그 파일 내용이 부족해요.**  
     -   config.json에서 log 항목을 true로 변경할 수 있습니다.
@@ -105,7 +105,7 @@
     바이러스가 있다고 나오는건, python코드를 exe로 만드는 `pyinstaller`를 사용해서입니다.
     그 이유는 [pyinstaller issue](https://oo.pe/https://github.com/pyinstaller/pyinstaller/issues/603#issuecomment-59615569) 에 적혀있습니다.
 -   **_Ask4 : GUI라 버그가 많은거같습니다. 구버전을 사용하고 싶습니다_**  
-    [구버전](https://oo.pe/https://github.com/Insiro/GenshinVoiceManager/releases/tag/1.0.0)  
+    [구버전](https://oo.pe/https://github.com/Insiro/G_VoiceManager/releases/tag/1.0.0)  
     [사용법](./howToUse.old)  
 -   **_Ask5 : 최신 버전을 사용하고 싶습니다._**  
     [튜토리얼](./home)의 직접 빌드 또는 직접 실행을 하시면 됩니다
