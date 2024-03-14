@@ -20,10 +20,10 @@
 
 <details>
 <summary>스크린 샷</summary>
-<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/메인.webp"/>
-<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/모드관리.webp"/>
-<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/모드생성.webp"/>
-<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/설정.webp"/>
+<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/pageMain.webp"/>
+<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/pageModmanage.webp"/>
+<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/pageModCreate.webp"/>
+<img style="width: 380px; height: 640px; display: "inline"" src="./imgs/pageSettting.webp"/>
 </details>
 
 ### 설치법
@@ -57,7 +57,7 @@ build.cmd
 
 3. 프로그램을 실행하면 아래와 같이 한 폴더 안에 파일들이 생성됩니다.
    이를 고려하여 별도의 폴더를 만들어서 프로그램을 실행해주세요.
-   ![alt text](./imgs/폴더.webp)
+   ![alt text](./imgs/appFolder.webp)
 
 ### 모드 생성 및 적용법
 
@@ -109,7 +109,7 @@ build.cmd
     - Temp: 임시 파일이 저장되는 폴더입니다.
     - Backup: 원본 음성 파일이 저장되는 폴더입니다. 게임 설치 경로와 동일한 디스크에 설정하는 것이 권장됩니다.
 
-5. 테마
+5. 테마  
 config.json 파일에서 theme 값을 변경하여 테마를 변경할 수 있습니다. 다크 테마는 글씨가 잘 보이지 않을 수 있습니다.  
 다음은 사용 가능한 테마 목록입니다:
 
